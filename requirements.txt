@@ -1,0 +1,5 @@
+pymupdf
+pillow
+numpy
+onnxruntime
+# then, separately: pip install --no-deps docuwarp
