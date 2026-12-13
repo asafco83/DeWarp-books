@@ -3,3 +3,4 @@ pillow
 numpy
 onnxruntime
 # then, separately: pip install --no-deps docuwarp
+# optional second engine:  pip install page-dewarp

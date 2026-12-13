@@ -22,6 +22,12 @@ It runs on your own computer. Nothing is uploaded.
 
    You can skip this step: `Dewarp.bat` installs whatever is missing the first time you run it.
 
+4. **Optional: the second engine.** In ⚙ Options you can switch to **page-dewarp**. It fits a 3D sheet to the page instead of using AI. It's slower, ignores the strength slider, and was weaker on our test pages, so most people don't need it. To use it, run this once:
+
+   ```
+   py -m pip install page-dewarp
+   ```
+
 ## Use
 
 **Double-click `Dewarp.bat`.** Your browser opens. Pick a PDF from the folder, or drag a PDF onto `Dewarp.bat` to open it directly.
@@ -58,7 +64,7 @@ Run `py dewarp_pdf.py -h` for all options.
 | `Dewarp.bat` | Double-click launcher (Windows) |
 | `dewarp_gui.py` | The page-by-page tool with live preview (opens in your browser) |
 | `dewarp_pdf.py` | The dewarping engine, also usable from the command line |
-| `requirements.txt` | The libraries, for `pip install -r requirements.txt` (then install docuwarp with `--no-deps`, as above) |
+| `requirements.txt` | The libraries, for `pip install -r requirements.txt` (then install docuwarp with `--no-deps`, as above; page-dewarp is optional) |
 
 The straightening uses the UVDoc neural network (through the `docuwarp` package), running on your computer's CPU.
 
