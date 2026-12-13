@@ -3,6 +3,8 @@
 Straightens curved and warped book pages in a PDF: phone photos and scans where the lines bend near the spine. You check each page with a live before/after preview and a strength slider, then export a new, flat PDF.
 
 It runs on your own computer. Nothing is uploaded.
+<img width="1519" height="906" alt="image" src="https://github.com/user-attachments/assets/129310da-64bf-4c69-96cb-4f7eb7b5d82f" />
+
 
 ## Setup (once, Windows)
 
